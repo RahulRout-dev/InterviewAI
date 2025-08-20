@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/SignUpPage/page": "app/SignUpPage/page.js",
+  "/InterviewScreen/page": "app/InterviewScreen/page.js",
+  "/SkillSelector/page": "app/SkillSelector/page.js"
+}
